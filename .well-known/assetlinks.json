@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.tuntunoo.tto",
+        "sha256_cert_fingerprints": ["84:36:EE:B8:B5:2E:5B:97:67:67:90:EF:45:47:F5:66:6B:8D:38:86:54:48:99:FE:68:54:79:C9:A0:B8:F1:B7"]
+      }
+    }]
